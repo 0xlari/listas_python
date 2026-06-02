@@ -185,3 +185,44 @@ Próxima aula a adicionar:
 
 
 ---
+
+### Correção das respostas do mini quiz da Aula 3
+
+#### 1. O que é encapsulamento?
+Sua resposta:
+> Serve para proteger informações
+
+Está certa na ideia. Forma mais precisa:
+- encapsulamento é **proteger os dados do objeto e controlar como eles são acessados ou alterados**
+
+#### 2. O que o `_` em `_height` quer indicar?
+Sua resposta:
+> Indica que esse atributo esta protegido que so deve ser alterado direto na class
+
+A ideia principal está boa. Forma mais precisa:
+- indica que o atributo é **protegido/interno**
+- o ideal é **não mexer direto fora da classe**
+- o correto costuma ser acessar por métodos como getter e setter
+
+#### 3. Para que serve um getter?
+Sua resposta:
+> Para retornar de forma protefida
+
+Boa ideia. Forma mais precisa:
+- getter serve para **devolver o valor de um atributo protegido de forma controlada**
+
+#### 4. Para que serve um setter?
+Sua resposta:
+> Serve para alterar de forma segura
+
+Certo.
+
+#### 5. Por que `set_height(-10)` é melhor do que mexer direto em `_height`?
+Sua resposta:
+> Pq ele altera somente o que esta pedindo entao nao corre risco de alterar mais nada
+
+A ideia de segurança está certa, mas a resposta mais precisa é:
+- porque o setter pode **validar o valor antes de alterar**
+- assim ele pode impedir valores inválidos, como altura negativa
+
+---
