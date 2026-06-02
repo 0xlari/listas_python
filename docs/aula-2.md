@@ -184,3 +184,29 @@ Se estiver tudo certo:
 Success: no issues found
 ```
 
+### Correção das respostas do mini quiz da Aula 2
+
+#### 1. Qual a diferença entre `print` e `return`?
+Sua ideia estava certa. Forma mais precisa:
+- `print` mostra na tela
+- `return` devolve um valor para quem chamou a função
+
+#### 2. Se um método faz `return f"{self.name}"`, o tipo de retorno deve ser qual?
+Resposta correta:
+- `str`
+
+#### 3. Se um método só imprime algo, o retorno ideal costuma ser qual?
+Resposta correta:
+- `None`
+
+#### 4. Em `def grow(self, amount):`, quem é `amount`?
+Resposta correta:
+- é um **parâmetro**
+
+#### 5. Se `show()` já usa `print` dentro, o que pode acontecer se eu fizer `print(show())`?
+Resposta correta:
+- pode imprimir o conteúdo
+- e depois mostrar `None`
+
+---
+
