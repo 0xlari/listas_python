@@ -227,3 +227,39 @@ Próxima aula a adicionar:
 - `@classmethod`
 - classe aninhada
 - como isso apareceu no ex6
+
+
+## Correção das respostas do mini quiz 4
+
+### 1. O que é herança?
+Sua resposta:
+> herança são atributos e metodos que uma filha herda
+
+Está certa na ideia. Forma mais precisa:
+- herança é quando uma classe filha **reaproveita atributos e métodos** de uma classe mãe
+
+### 2. Qual a diferença entre classe mãe e classe filha?
+Sua resposta:
+> o Mae é o modelo e a filha herda atributos e metodos desse modelo
+
+Boa ideia. Forma mais precisa:
+- **classe mãe** = base com características comuns
+- **classe filha** = classe especializada que herda da mãe e pode acrescentar comportamentos próprios
+
+### 3. Para que serve `super()`?
+Resposta correta:
+- `super()` serve para chamar comportamento da classe mãe dentro da classe filha
+
+### 4. O que é override?
+Resposta correta:
+- override é quando a classe filha sobrescreve um método que já existe na classe mãe
+
+### 5. Por que `Flower.show()` pode usar `super().show()`?
+Sua resposta:
+> pq super.show mostra o show com os atributos determinados na mae
+
+Correto. Forma mais precisa:
+- porque `super().show()` reaproveita a parte comum do método `show()` da classe mãe
+- assim a filha não precisa reescrever nome, altura e idade do zero
+
+---
